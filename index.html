@@ -1,454 +1,333 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-  <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-  <link rel="stylesheet" href="jemdoc.css" type="text/css" />
-  <link rel="shortcut icon" href="favicon.ico" />
-  <link rel="bookmark" href="favicon.ico" type="image/x-icon" 　 />
-  <title>Jiong Lou (娄炯) </title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiong Lou (娄炯) | Shanghai Jiao Tong University</title>
+  <meta name="description" content="Jiong Lou studies scheduling for edge and cloud computing, efficient language model inference, and the reliability and security of AI agents at Shanghai Jiao Tong University.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-  <table summary="Table for page layout." id="tlayout">
-    <tr valign="top">
-      <td id="layout-menu">
-        <div class="menu-category">Menu</div>
-        <div class="menu-item"><a href="index.html" class="current">Home</a></div>
-        <div class="menu-item"><a href="https://scholar.google.com/citations?user=PN5PFtEAAAAJ&hl=zh-CN">Google
-            Scholar</a></div>
-        <div class="menu-item"><a href="https://www.researchgate.net/profile/Jiong-Lou">ResearchGate</a></div>
-
-      </td>
-      <td id="layout-content">
-        <div id="toptitle">
-          <h1>Jiong Lou (娄炯) </h1>
-        </div>
-        <table class="imgtable">
-          <tr>
-            <td>
-              <a href="https://ljandshp.github.io/"><img src="photos/bio.jpg" alt="alt text" width=""
-                  height="160px" /></a>&nbsp;
-            </td>
-            <td align="left">
-              <p><b>Research Assistant Professor, </b> <br />
-                Department of Computer Science and Engineering, <b>Shanghai Jiao Tong University</b> <br />
-                Shanghai, China <br />
-                E-mail: <a href="mailto:lou-j@cs.sjtu.edu.cn">lou-j@cs.sjtu.edu.cn</a></p>
-            </td>
-          </tr>
-        </table>
-        <h2>About Me</h2>
-        <p>I received my B.S. degree and Ph.D. degree in the Department of Computer Science and Engineering, Shanghai
-          Jiao Tong University, China, in 2016 and 2023. I am very fortunate to be supervised by IEEE Fellow <b><a
-              href="https://scholar.google.com.hk/citations?user=Krl5HRcAAAAJ&hl=zh-CN">Prof.
-              Jie Li</a></b> and IEEE Fellow <b><a
-              href="https://scholar.google.com.hk/citations?user=jtvFB20AAAAJ&hl=zh-CN">Prof. Weijia Jia</a></b>. My
-          current research interests include edge computing,
-          task scheduling,
-          and container management. Since 2023, I have been a research assistant professor in Department of Computer
-          Science and
-          Engineering, Shanghai Jiao Tong University, and I am a member of <a href="https://ibdsys.sjtu.edu.cn/">IBDS
-            LAB</a>. From 2018 to 2022, I have been a research assistant
-          in the University of Macau and Beijing Normal
-          University. I have published more than twenty papers in leading journals and conferences (e.g., ToN, TC, TMC, TDSC, ICDE, IJCAI). I
-          have served as a reviewer for ToN, TMC, TPDS, TDSC, TSC, INFOCOM, ICDCS, CN, JPDC, IoT-J, and CCGRID.
-        </p>
-        <h2>Research</h2>
-        <h3>Research Interests</h3>
-        <ul>
-          <li>
-            <p>Edge Computing</p>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="school" href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="profile">
+      <div class="identity">
+        <h1>Jiong Lou <span lang="zh-Hans">娄炯</span></h1>
+        <p class="position">Research Assistant Professor</p>
+        <p class="affiliation"><a href="https://www.cs.sjtu.edu.cn/en/">School of Computer Science</a><span class="dot"> · </span><a href="https://ibdsys.sjtu.edu.cn/">iBDS Lab</a></p>
+      </div>
+      <img class="portrait" src="photos/bio.jpg" width="3456" height="5184" alt="Jiong Lou">
+      <p class="intro">I work on efficient and secure AI agents. I study how to run large language models on devices with limited memory, recover context from past interactions, and test whether agents can safely use third-party tools.</p>
+      <div class="links">
+        <a href="mailto:lou-j@cs.sjtu.edu.cn">lou-j@cs.sjtu.edu.cn</a>
+        <a href="https://scholar.google.com/citations?user=PN5PFtEAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://dblp.org/pid/223/2646.html">DBLP</a>
+        <a href="https://www.cs.sjtu.edu.cn/jiaoshiml/loujiong.html" lang="zh-Hans">学院主页</a>
+      </div>
+    </div>
+    <section id="research">
+      <h2>Research</h2>
+      <div class="topics">
+        <article>
+          <h3>Scheduling and inference</h3>
+          <p>How should we split model training across processors and schedule inference when several applications share the same GPUs?</p>
+          <div class="links"><a href="#p72">Beyond the Node Barrier</a><a href="#p9">HeraSys</a></div>
+        </article>
+        <article>
+          <h3>Agent memory and retrieval</h3>
+          <p>Which past events and source passages does an agent need to answer a question within a fixed token budget?</p>
+          <div class="links"><a href="#p18">E-mem</a><a href="#p71">TRIDENT</a></div>
+        </article>
+        <article>
+          <h3>Agent security</h3>
+          <p>How can we check third-party skills before use and keep one compromised agent from misleading its collaborators?</p>
+          <div class="links"><a href="#p13">PROTEUS</a><a href="#p23">MAS-Shield</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="publications">
+      <div class="section-head">
+        <h2>Selected publications</h2>
+        <a href="https://scholar.google.com/citations?user=PN5PFtEAAAAJ&amp;hl=en">Google Scholar profile ↗</a>
+      </div>
+      <p class="legend"><sup>*</sup> Corresponding author &emsp; <sup>†</sup> Equal contribution</p>
+      <details open>
+        <summary>2026</summary>
+        <ol class="papers">
+          <li id="p13">
+            <h3><a href="https://neurips.cc/virtual/2026/poster/152602">PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems</a></h3>
+            <p><span>Zhaojiacheng Zhou</span>, <span>Kaixiang Wang</span>, <span>Yanzhi Li</span>, <span>Hefeng Zhou</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>NeurIPS 2026</b> &nbsp; Poster <span aria-hidden="true">·</span> <a href="https://openreview.net/forum?id=RuT4sYakMl">OpenReview</a> <span aria-hidden="true">·</span> <a href="https://github.com/SJTU-iBDS-Lab/proteus">Code</a></div>
           </li>
-          <li>
-            <p>Blockchian</p>
+          <li id="p71">
+            <h3><a href="https://neurips.cc/virtual/2026/poster/155841">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a></h3>
+            <p><span>Wutong Zhang</span>, <span>Richard Liu</span>, <span>Sizhe Zhang</span>, <span>Hefeng Zhou</span>, <span>Kaixiang Wang</span>, <span>Celimuge Wu</span>, <span>Wei Zhao</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Jie Li</span></p>
+            <div class="meta"><b>NeurIPS 2026</b> &nbsp; Poster <span aria-hidden="true">·</span> <a href="https://openreview.net/forum?id=2UTqijjMAy">OpenReview</a> <span aria-hidden="true">·</span> <a href="https://github.com/tomzhang97/Trident">Code</a></div>
           </li>
-          <li>
-            <p>Edge AI</p>
+          <li id="p72">
+            <h3><a href="https://neurips.cc/virtual/2026/poster/149841">Beyond the Node Barrier: Zero-Shot Strategy Planning for LLM Training on Super-Nodes</a></h3>
+            <p><span>Shijie Shen</span>, <span>Pierre Leca</span>, <span>Jie Li</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Chong Li<sup>*</sup></span></p>
+            <div class="meta"><b>NeurIPS 2026</b> &nbsp; Poster <span aria-hidden="true">·</span> <a href="https://openreview.net/forum?id=mtK2qojsrZ">OpenReview</a></div>
           </li>
-        </ul>
-        <h3>Recent Publications (selected)</h3>
-        <p><b>Note</b>: * indicates corresponding authors; authors marked with * on the same paper are co-corresponding authors.</p>
-        <ol>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Zhaojiacheng Zhou, <b>Jiong Lou*</b>, Kaixiang Wang, Yanzhi Li, Hefeng Zhou, Jie Li*.
-                <a href="https://openreview.net/forum?id=RuT4sYakMl">PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems</a>.
-                NeurIPS 2026, accepted (poster).
-            </p>
+          <li id="p18">
+            <h3><a href="https://proceedings.mlr.press/v306/wang26ee.html">E-mem: Multi-Agent Based Episodic Context Reconstruction for LLM Agent Memory</a></h3>
+            <p><span>Kaixiang Wang<sup>†</sup></span>, <span>Yidan Lin<sup>†</sup></span>, <span>Zihan Wang</span>, <span>Bunyod Suvonov</span>, <span>Zhaojiacheng Zhou</span>, <span>Yuxiang Zheng</span>, <span>Jiaxi Cao</span>, <span>Zhiheng Dong</span>, <span>Chentao Wu</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>ICML 2026</b> &nbsp; PMLR 306, 128082–128103 <span aria-hidden="true">·</span> <a href="https://github.com/dog-last/E-mem">Code</a></div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Wutong Zhang, <b>Jiong Lou*</b>, Richard Liu, Sizhe Zhang, Hefeng Zhou, Kaixiang Wang, Celimuge Wu, Wei Zhao, Jie Li*.
-                <a href="https://openreview.net/forum?id=2UTqijjMAy">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a>.
-                NeurIPS 2026, accepted (poster).
-            </p>
+          <li id="p9">
+            <h3><a href="https://proceedings.mlr.press/v306/li26fz.html">HeraSys: Collaborative Serving of Multiple LLM Workflows via Fine-Grained End-to-End Optimization</a></h3>
+            <p><span>Size Li</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Hongrui Liang</span>, <span>Jianxiong Guo</span>, <span><strong>Jiong Lou</strong></span>, <span>Tian Wang</span>, <span>Weijia Jia</span></p>
+            <div class="meta"><b>ICML 2026</b> &nbsp; PMLR 306, 70291–70308</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Shijie Shen, Chong Li, Pierre Leca, <b>Jiong Lou*</b>, Jie Li*.
-                <a href="https://openreview.net/forum?id=mtK2qojsrZ">Beyond the Node Barrier: Zero-Shot Strategy Planning for LLM Training on Super-Nodes</a>.
-                NeurIPS 2026, accepted (poster).
-            </p>
+          <li id="p12">
+            <h3><a href="https://doi.org/10.1109/infocom59046.2026.11571461">RAP: Resource-Adaptive Planning for Efficient LLM Tool Calling in Edge Computing</a></h3>
+            <p><span>Tao Liu</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Jianxiong Guo</span>, <span><strong>Jiong Lou</strong></span>, <span>Tian Wang</span>, <span>Weijia Jia</span></p>
+            <div class="meta"><b>IEEE INFOCOM 2026</b> &nbsp; 1–6</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button>Xuan Liu, Hefeng Zhou, Sicheng Chen, Chao Yang, Xingcheng Xu, Jingjing Qu, <b>Jiong Lou</b>, Jie Li, Xia Hu.
-                <a href="https://openreview.net/forum?id=gbNrlNSO61">Privacy-Preserving Text Sanitization for Distributed Agents Collaboration via Disentangled Representations</a>.
-                EMNLP 2026, accepted (main conference, long paper).
-            </p>
+          <li id="p8">
+            <h3><a href="https://aclanthology.org/2026.emnlp-main.1052/">Privacy-Preserving Text Sanitization for Distributed Agents Collaboration via Disentangled Representations</a></h3>
+            <p><span>Xuan Liu<sup>†</sup></span>, <span>Hefeng Zhou<sup>†</sup></span>, <span>Sicheng Chen</span>, <span>Chao Yang</span>, <span>Xingcheng Xu</span>, <span>Jingjing Qu<sup>*</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Jie Li</span>, <span>Xia Hu</span></p>
+            <div class="meta"><b>EMNLP 2026</b> &nbsp; Main conference, 24148–24170</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Kaixiang Wang, Yidan Lin, <b>Jiong Lou*</b>, Zhaojiacheng Zhou, Bunyod Suvonov, Jie Li.
-                E-mem: Multi-Agent Based Episodic Context Reconstruction for LLM Agent Memory.
-                In: Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), July 6-11, 2026, Seoul, South Korea.
-            </p>
+          <li id="p23">
+            <h3><a href="https://aclanthology.org/2026.findings-emnlp.353/">MAS-Shield: A Defense Framework for Secure and Efficient LLM MAS</a></h3>
+            <p><span>Kaixiang Wang</span>, <span>Zhaojiacheng Zhou</span>, <span>Bunyod Suvonov</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Zihan Wang</span>, <span>Yuxiang Zheng</span>, <span>Yidan Lin</span>, <span>Wutong Zhang</span>, <span>Xianghan Kong</span>, <span>Chentao Wu</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>Findings of EMNLP 2026</b> &nbsp; 7378–7398</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Size Li, Zhiqing Tang*, Hongrui Liang, Jianxiong Guo, <b>Jiong Lou</b>, Tian Wang, Weijia Jia.
-                HeraSys: Collaborative Serving of Multiple LLM Workflows via Fine-Grained End-to-End Optimization.
-                In: Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), July 6-11, 2026, Seoul, South Korea.
-            </p>
+          <li id="p6">
+            <h3><a href="https://aclanthology.org/2026.findings-acl.1250/">Evolving Agentic Workflow Driven by Human-Agent Collaboration</a></h3>
+            <p><span>Yuxin Liu<sup>†</sup></span>, <span>Jinxuan Zhang<sup>†</sup></span>, <span>Yuezhang Peng</span>, <span>Hefeng Zhou</span>, <span>Xiangfeng Wang</span>, <span><strong>Jiong Lou</strong></span>, <span>Chentao Wu</span>, <span>Jie Li<sup>*</sup></span>, <span>Jingjing Qu<sup>*</sup></span>, <span>Chaochao Lu</span></p>
+            <div class="meta"><b>Findings of ACL 2026</b> &nbsp; 24960–24969</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button>Zihan Wang, Feiyang Chen, Yuxiang Zheng, <b>Jiong Lou</b>, Wugedele Bao, Celimuge Wu, Wei Zhao, Jie Li.
-                <a href="https://ieeexplore.ieee.org/document/11619025">Anchor Drag Attack: Exploiting Information Asymmetry in Bitcoin's Stratified Topology</a>.
-                In: Proceedings of the 46th IEEE International Conference on Distributed Computing Systems (ICDCS 2026), pp. 524-534, June 22-25, 2026, Seoul, South Korea.
-            </p>
+          <li id="p7">
+            <h3><a href="https://doi.org/10.1109/2575-8411.2026.00056">Anchor Drag Attack: Exploiting Information Asymmetry in Bitcoin&#x27;s Stratified Topology</a></h3>
+            <p><span>Zihan Wang</span>, <span>Feiyang Chen</span>, <span>Yuxiang Zheng</span>, <span><strong>Jiong Lou</strong></span>, <span>Wugedele Bao</span>, <span>Celimuge Wu</span>, <span>Wei Zhao</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE ICDCS 2026</b> &nbsp; 524–534</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Zhifei Xu, Zhiqing Tang, <b>Jiong Lou</b>, Zhi Yao, Xuan Xie, Tian Wang, Yinglong Wang, Weijia Jia.
-                EAT: QoS-Aware Edge-Collaborative AIGC Task Scheduling via Attention-Guided Diffusion Reinforcement Learning.
-                IEEE Transactions on Mobile Computing, accepted.
-            </p>
+          <li id="p19">
+            <h3><a href="https://doi.org/10.1109/tmc.2026.3656318">EAT: QoS-Aware Edge-Collaborative AIGC Task Scheduling via Attention-Guided Diffusion Reinforcement Learning</a></h3>
+            <p><span>Zhifei Xu</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Zhi Yao</span>, <span>Xuan Xie</span>, <span>Tian Wang</span>, <span>Yinglong Wang</span>, <span>Weijia Jia</span></p>
+            <div class="meta"><b>IEEE TMC 2026</b> &nbsp; 25(7), 9980–9996</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Hongze Liu, Mengru Wang, Junzhe Liu, Shijing Yuan, <b>Jiong Lou</b>, Chentao Wu, Jie Li.
-                CAST: Cluster-Driven Truthful Crowdfunding Mechanism for Shared AI Service Deployment.
-                IEEE Transactions on Services Computing, accepted.
-            </p>
+          <li id="p27">
+            <h3><a href="https://doi.org/10.1109/TMC.2025.3613450">Multi-Layer Scheduling in Gig Platforms Using a Generative Diffusion Model With Duality Guidance</a></h3>
+            <p><span>Xinyu Lu</span>, <span>Zhanbo Feng</span>, <span><strong>Jiong Lou</strong></span>, <span>Chentao Wu</span>, <span>Guangtao Xue</span>, <span>Wei Zhao</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TMC 2026</b> &nbsp; 25(2), 2927–2940</div>
           </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Kailai Li†, <b>Jiong Lou†</b>, Jiawei Sun, Honghong Zeng, Chentao Wu, Yuan Luo, Wen Li, Wei Zhao, Shouguo Du, Jie Li.
-                GD^2: Robust Graph Learning under Label Noise via Dual-View Prediction Discrepancy.
-                Neurips 2025, accepted.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Xinyu Lu, Zhanbo Feng, <b>Jiong Lou</b>, Chentao Wu, Guangtao Xue, Wei Zhao, Jie Li.
-                Multi-layer Scheduling in Gig Platforms Using a Generative Diffusion Model with Duality Guidance.
-                IEEE Transactions on Mobile Computing, accepted.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button>Kailai Li, Jiawei Sun, <b>Jiong Lou*</b>, Zhanbo Feng, Hefeng Zhou, Chentao Wu, Guangtao Xue, Wei Zhao, Jie Li.
-                Leveraging Peer-Informed Label Consistency for Robust Graph Neural Networks with Noisy Labels.
-                In: Proceedings of the 34th International Joint Conference on Artificial Intelligence (IJCAI 2025), August 16-22, 2025, Montreal, Canada.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button>Yuxin Liu, Yuezhang Peng, Xinyu Lu, Hefeng Zhou, Hongze Liu, <b>Jiong Lou*</b>, Chentao Wu, Wei Zhao, Jie Li.
-                LOVO: Efficient Complex Object Query in Large-Scale Video Datasets.
-                In: Proceedings of the 41st IEEE International Conference on Data Engineering (ICDE 2025), May 19-23, 2025, Hong Kong, China.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Xinyu Lu, <b>Jiong Lou*</b>, Jie Li, Runhui Xu, Chentao Wu,Zhi Liu Yuan Luo, Yang Yang.
-                Towards Bi-level Supply/Demand Balanced Charging Systems via Online Power Scheduling.
-                IEEE Transactions on Mobile Computing (TMC), 24(9): 8405-8422, 2025.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Honghong Zeng, <b>Jiong Lou*</b>, Kailai Li, Chentao Wu, Guangtao Xue, Yuan Luo, Fan Cheng, Wei Zhao, Jie Li.
-                ESFL: Accelerating Poisonous Model Detection in Privacy-Preserving Federated Learning.
-                IEEE Transactions on Dependable and Secure Computing (TDSC), 22(4): 3780-3794, 2025.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Xinyu Lu, Jiawei Sun, <b>Jiong Lou</b>, Yusheng Ji, Chentao Wu, Wei Zhao, Guangtao Xue, Yuan Luo, Fan Cheng, Jie Li.
-                V2PCP: Toward Online Booking Mechanism for Private Charging Piles.
-                IEEE Transactions on Intelligent Transportation Systems (TITS), 26(2): 2514-2529, 2025.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Zhanbo Feng, Yuanjie Wang, Jie Li, Fan Yang, <b>Jiong Lou</b>, Tiebin Mi, Robert Qiu, Zhenyu Liao.
-                Robust and Communication-Efficient Federated Domain Adaptation via Random Features.
-                IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(3):1411-1424, 2025.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Zhenzheng Li,
-              <b>Jiong Lou</b>, Zhiqing Tang, Jianxiong Guo, Tian Wang, Weijia Jia, Wei Zhao.
-              Online Layer-Aware Joint Request Scheduling, Container Placement, and Resource Provision in Edge Computing.
-              IEEE Transactions on Services Computing, vol. 18, no. 1, pp. 328-341, Jan.-Feb. 2025.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button>Zhenzheng Li,
-              <b>Jiong Lou</b>, Jianfei Wu, Jianxiong Guo, Zhiqing Tang, Pingshen, Weijia Jia, Wei Zhao.
-              Online Container Scheduling with Fast Function Startup and Low Memory Cost in Edge Computing.
-              IEEE Transactions on Computers, vol. 73, no. 12, pp. 2747-2760, Dec. 2024.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button> Zhi Yao, Zhiqing
-              Tang, <b>Jiong Lou</b>, Weijia Jia. VELO: A Vector Database-Assisted Cloud-Edge Collaborative
-              LLM QoS Optimization Framework. In 2024 IEEE International Conference on Web Services (ICWS) (pp. 865-876). IEEE.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Honghong Zeng, Jie Li, <b>Jiong
-                Lou</b>, Shijing Yuan, Chentao Wu,
-              Wei Zhao, Sijin Wu, Zhiwen Wang. BSR-FL: An Efficient Byzantine-Robust Privacy-Preserving Federated
-              Learning Framework. IEEE Transactions on Computers (TC), 73(8):2096-2110, 2024.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Hanshuai Cui, Zhiqing Tang,
-              <b>Jiong Lou</b>, Weijia Jia, Wei Zhao. Latency-Aware
-              Container Scheduling in Edge Cluster Upgrades: A Deep Reinforcement Learning Approach. IEEE Transactions on Services Computing, vol. 17, no. 5, pp. 2530-2543, Sept.-Oct. 2024.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Zhiqing Tang, Fangyi Mou,
-              <b>Jiong Lou</b>, Weijia Jia, Yuan Wu, Wei Zhao. Joint
-              Resource Overbooking and Container Scheduling in Edge Computing.  IEEE Transactions on Mobile Computing, vol. 23, no. 12, pp. 10903-10917, Dec. 2024.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> <b>Jiong Lou</b>, Zhiqing
-              Tang, Xinyu Lu, Shijing Yuan, Jie Li, Weijia Jia, Chentao Wu.
-              Efficient Serverless Function Scheduling in Edge Computing. ICC 2024-IEEE International Conference on
-              Communications (ICC), 2024: 1-6. </p>
-          </li>
-          <!-- <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> Shijing Yuan, Yusen Wang,
-              Jie Li, <b>Jiong Lou</b>, Chentao Wu, Song Guo, Yang Yang.
-              Online Data Trading for Cloud-Edge Collaboration Architecture. ICC 2024-IEEE International Conference on
-              Communications (ICC), 2024: 1-6. </p>
-          </li> -->
-          <!-- <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> Fangyi Mou, Zhiqing Tang,
-              <b>Jiong Lou</b>, Jianxiong Guo, Wenhua Wang, Tian Wang. Joint
-              Task Scheduling and Container Image Caching in Edge Computing. 2024 20th International Conference on
-              Mobile Ad-Hoc and Sensor Networks (MSN), 2024: 1-6.
-            </p>
-          </li> -->
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> <b>Jiong Lou</b>, Zhiqing Tang,
-              Weijia Jia, Wei Zhao, Jie Li. Startup-aware
-              Dependent Task Scheduling with Bandwidth Constraints in Edge Computing. IEEE Transactions on Mobile
-              Computing, 2024, 23(2): 1586-1600.</p>
-          </li>
-          <!-- <li>
-            <p><button style="color:white;background-color: rgb(230, 119, 15);">EI</button> Hanshuai Cui, Zhiqing Tang,
-              <b>Jiong Lou</b>, Weijia Jia. Online Container Scheduling for
-              Low-Latency IoT Services in Edge Cluster Upgrade: A Reinforcement Learning Approach. 2023 IEEE/CIC
-              International Conference on Communications in China (ICCC), 2023: 1-6.
-            </p>
-          </li> -->
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> <b>Jiong Lou</b>, Zhiqing Tang,
-              Songli Zhang, Weijia Jia, Wei Zhao, Jie Li.
-              Cost-Effective Scheduling for Dependent Tasks with Tight Deadline Constraints in Mobile Edge Computing.
-              IEEE Transactions on Mobile Computing, 2023, 22(10): 5829-5845.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> <b>Jiong Lou</b>, Hao Luo,
-              Zhiqing Tang, Weijia Jia, Wei Zhao. Efficient
-              Container Assignment and Layer Sequencing in Edge Computing. IEEE Transactions on Services Computing,
-              2023, 16(2): 1118-1132.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> <button
-                style="color:white;background-color: rgb(102, 29, 117);"> JCR-Q2</button> <b>Jiong Lou</b>, Zhiqing
-              Tang, Weijia Jia. Energy-efficient Joint Task
-              Assignment and Migration in Data Centers: A Deep Reinforcement Learning Approach. IEEE Transactions on
-              Network and Service Management (TNSM), 2023, 20(2): 961-973.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Zhiqing Tang, <b>Jiong Lou</b>,
-              Weijia Jia. Layer Dependency-aware Learning
-              Scheduling Algorithms for Containers in Mobile Edge Computing. IEEE Transactions on Mobile Computing,
-              2023, 22(6): 3444-3459.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(180, 48, 48);">CCF-A</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Zhiqing Tang, Fangyi Mou,
-              <b>Jiong Lou</b>, Weijia Jia, Yuan Wu, Wei Zhao.
-              Multi-user Layer-aware Online Container Migration in Edge-assisted vehicular Networks. IEEE/ACM
-              Transactions on Networking, 2023, early access: 1-16.
-            </p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(39, 71, 186);">CCF-B</button> <button
-                style="color:white;background-color: rgb(29, 117, 62);"> JCR-Q1</button> Songli Zhang, Weijia Jia,
-              Zhiqing Tang, <b>Jiong Lou</b>, Wei Zhao. Efficient
-              Instance Reuse Approach for Service Function Chain Placement in Mobile Edge Computing. Computer Networks,
-              2022, 211: 109010.</p>
-          </li>
-          <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> Zhiqing Tang, <b>Jiong
-                Lou</b>, Fuming Zhang, Weijia Jia. Dependent Task Offloading for
-              Multiple Jobs in Edge Computing. 2020 29th International Conference on Computer Communications and
-              Networks (ICCCN), 2020: 1-9. </p>
-          </li>
-          <!-- <li>
-            <p><button style="color:white;background-color: rgb(186, 179, 39);">CCF-C</button> Fuming Zhang, Zhiqing
-              Tang, <b>Jiong Lou</b>, Weijia Jia. Online Joint Scheduling of
-              Delay-Sensitive and Computation-Oriented Tasks in Edge Computing. 2019 15th International Conference on
-              Mobile Ad-Hoc and Sensor Networks (MSN), 2019: 303-308.</p>
-          </li> -->
-          <!-- <li>
-            <p><button style="background-color: rgb(186, 179, 39);">CCF-C</button> Shaohua Zhang, <b>Jiong Lou</b>, Xiaojie Zhou, Weijia Jia. Entity linking facing
-              incomplete knowledge base. Web Information Systems Engineering–WISE 2018: 19th International Conference
-              (WISE). Springer International Publishing, 2018: 325-334.</p>
-          </li>
-          <li>
-            <p><button style="background-color: rgb(186, 179, 39);">CCF-C</button> Yongjian You, Shaohua Zhang, <b>Jiong Lou</b>, Xinsong Zhang, Weijia Jia. Neural Typing
-              Entities in Chinese-Pedia. Web and Big Data: Second International Joint Conference, APWeb-WAIM 2018.
-              Springer International Publishing, 2018: 385-399.</p>
-          </li> -->
-        </ol>
-        <h3>Publication Statistics</h3>
-        <table style="width: 100%; border-collapse: collapse;">
-          <tr>
-            <th style="padding: 8px; border: 1px solid #ddd; background-color: #f2f2f2;">Category</th>
-            <th style="padding: 8px; border: 1px solid #ddd; background-color: #f2f2f2;">CCF-A</th>
-            <th style="padding: 8px; border: 1px solid #ddd; background-color: #f2f2f2;">CCF-B</th>
-            <th style="padding: 8px; border: 1px solid #ddd; background-color: #f2f2f2;">CCF-C</th>
-            <th style="padding: 8px; border: 1px solid #ddd; background-color: #f2f2f2;">Total</th>
-          </tr>
-          <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;"><b>All</b></td>
-            <td style="padding: 8px; border: 1px solid #ddd;">23</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">16</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">10</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">49</td>
-          </tr>
-          <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;"><b>First/Corr. Author</b></td>
-            <td style="padding: 8px; border: 1px solid #ddd;">11</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">2</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">3</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">16</td>
-          </tr>
-        </table>
-        <p><a href="https://scholar.google.com/citations?user=PN5PFtEAAAAJ&amp;hl=zh-CN">Full list of publications in
-            Google Scholar</a>.</p>
-        <h3>Research Experience</h3>
-        <p><b>Reviewer</b></p>
-        <ul>
-          <li>
-            <p>IEEE ToN
-            </p>
-          </li>
-          <li>
-            <p>IEEE TPDS
-            </p>
-          </li>
-          <li>
-            <p>IEEE TMC
-            </p>
-          </li>
-          <li>
-            <p>IEEE TSC
-            </p>
-          </li>
-          <li>
-            <p>IEEE INFOCOM</p>
-          </li>
-          <li>
-            <p>IEEE ICDCS</p>
-          </li>
-          <li>
-            <p>CN</p>
-          </li>
-          <li>
-            <p>JPDC</p>
-          </li>
-          <li>
-            <p>IEEE IOT-J</p>
-          </li>
-        </ul>
-        <p><b>TPC Member</b></p>
-        <ul>
-          <li>
-            <p>IEEE/ACM CCGRID 2024</p>
-          </li>
-        </ul>
-        <p><b>Teaching</b></p>
-        <ul>
-          <li>
-            <p>Mathematical Foundations of Computer Science, cs2304, Shanghai Jiao Tong University, Spring, 2024</p>
-          </li>
-          <li>
-            <p>Game Theory and the Internet Application, cs7324, Shanghai Jiao Tong University, Spring, 2024</p>
-          </li>
-          <li>
-            <p>计算机基础及网络, CS2401E, Shanghai Jiao Tong University, Autumn, 2024</p>
-          </li>
-        </ul>
-        <p><b>TA</b></p>
-        <ul>
-          <li>
-            <p>Computer Networking, Shanghai Jiao Tong University, 2017</p>
-          </li>
-        </ul>
-        <h2>Research Projects</h2>
-        <ul>
-          <li>
-            Key Technologies and Tools for Proactive Security Protection of Open-Source Agent Systems (开源智能体系统主动安全防护关键技术与工具研究). <br />
-            <b>Principal Investigator</b>, Shanghai Municipal Major Science and Technology Program (上海市市级科技重大专项“通用人工智能大模型基础研究”), Apr. 2026 - Mar. 2027.
-          </li>
-          <li>
-            基于DAG调度的深度神经网络内存占用优化研究. <br>
-            <b>Principal Investigator</b> Shanghai Jiao Tong University (新进教师启动计划), 2024 - 2026.
-          </li>
-          <li>
-            Service Deployment and Task Scheduling for Complex Edge Intelligence Scenarios (面向复杂边缘智能场景的服务部署与任务调度). <br>
-            <b>Principal Investigator</b>, National Natural Science Foundation of China (国家自然科学基金委青年科学基金项目), 2025 - 2027.
-          </li>
-        </ul>
-        <h2>Education</h2>
-        <ul>
-          <li>
-            <p>Ph.D., Department of Computer Science and Engineering, <a href="https://www.sjtu.edu.cn/">Shanghai Jiao
-                Tong University</a>, 06.2023</p>
-          </li>
-          <li>
-            <p>B.E., Department of Computer Science and Engineering, <a href="https://www.sjtu.edu.cn/">Shanghai Jiao
-                Tong University</a>, 06.2016</p>
-          </li>
-        </ul>
-        <h2>Work experience</h2>
-        <ol>
-          <li>
-            <p>Research Assistant Professor, Department of Computer Science and Engineering, Shanghai Jiao Tong
-              University, 07.2023-Present</p>
-          </li>
-          <li>
-            <p>Research Assistant, Institute of AI and Future Networks, Beijing Normal University, 10.2020-07.2022</p>
-          </li>
-          <li>
-            <p>Research Assistant, State Key Laboratory of Internet of Things for Smart Cit, University of Macau,
-              07.2018-07.2020</p>
+          <li id="p73">
+            <h3><a href="https://escholarship.org/uc/item/3g81s1j5">Rethinking SMT Defect Inspection from Human Visual Cognition: Modules that Boost Defect Performance</a></h3>
+            <p><span>Hefeng Zhou</span>, <span>Liyang Dong</span>, <span>Shuo Zhang</span>, <span>Yuanbin Wang</span>, <span>Yan Wu</span>, <span><strong>Jiong Lou</strong></span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>CogSci 2026</b> &nbsp; Annual Meeting of the Cognitive Science Society</div>
           </li>
         </ol>
-      </td>
-    </tr>
-  </table>
+      </details>
+      <details>
+        <summary>2025</summary>
+        <ol class="papers">
+          <li id="p16">
+            <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/c132c02176577c4319a878f6417a331a-Abstract-Conference.html">GD²: Robust Graph Learning under Label Noise via Dual-View Prediction Discrepancy</a></h3>
+            <p><span>Kailai Li<sup>†</sup></span>, <span><strong>Jiong Lou</strong><sup>†</sup></span>, <span>Jiawei Sun</span>, <span>Honghong Zeng</span>, <span>Wen Li<sup>*</sup></span>, <span>Chentao Wu</span>, <span>Yuan Luo</span>, <span>Wei Zhao</span>, <span>Shouguo Du</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>NeurIPS 2025</b> &nbsp; Advances in Neural Information Processing Systems 38</div>
+          </li>
+          <li id="p30">
+            <h3><a href="https://doi.org/10.24963/ijcai.2025/623">Leveraging Peer-Informed Label Consistency for Robust Graph Neural Networks with Noisy Labels</a></h3>
+            <p><span>Kailai Li</span>, <span>Jiawei Sun</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Zhanbo Feng</span>, <span>Hefeng Zhou</span>, <span>Chentao Wu</span>, <span>Guangtao Xue</span>, <span>Wei Zhao</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IJCAI 2025</b></div>
+          </li>
+          <li id="p35">
+            <h3><a href="https://doi.org/10.1109/icde65448.2025.00148">LOVO: Efficient Complex Object Query in Large-Scale Video Datasets</a></h3>
+            <p><span>Yuxin Liu</span>, <span>Yuezhang Peng</span>, <span>Hefeng Zhou</span>, <span>Hongze Liu</span>, <span>Xinyu Lu</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Chentao Wu</span>, <span>Wei Zhao</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE ICDE 2025</b></div>
+          </li>
+          <li id="p26">
+            <h3><a href="https://doi.org/10.1109/TSC.2025.3618892">CAST: Cluster-Driven Truthful Crowdfunding Mechanism for Shared AI Service Deployment</a></h3>
+            <p><span>Hongze Liu</span>, <span>Mengru Wang</span>, <span>Junzhe Liu</span>, <span>Shijing Yuan</span>, <span><strong>Jiong Lou</strong></span>, <span>Chentao Wu</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TSC 2025</b> &nbsp; 18(6), 3552–3566</div>
+          </li>
+          <li id="p37">
+            <h3><a href="https://doi.org/10.1109/tmc.2025.3558550">Towards Bi-Level Supply/Demand Balanced Charging Systems via Online Power Scheduling</a></h3>
+            <p><span>Xinyu Lu</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Jie Li<sup>*</sup></span>, <span>Runhui Xu</span>, <span>Chentao Wu</span>, <span>Zhi Liu</span>, <span>Yuan Luo</span>, <span>Yang Yang</span></p>
+            <div class="meta"><b>IEEE TMC 2025</b> &nbsp; 24(9), 8405–8422</div>
+          </li>
+          <li id="p41">
+            <h3><a href="https://doi.org/10.1109/tdsc.2025.3541633">ESFL: Accelerating Poisonous Model Detection in Privacy-Preserving Federated Learning</a></h3>
+            <p><span>Honghong Zeng</span>, <span><strong>Jiong Lou</strong><sup>*</sup></span>, <span>Kailai Li</span>, <span>Chentao Wu</span>, <span>Guangtao Xue</span>, <span>Yuan Luo</span>, <span>Fan Cheng</span>, <span>Wei Zhao</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TDSC 2025</b> &nbsp; 22(4), 3780–3794</div>
+          </li>
+          <li id="p42">
+            <h3><a href="https://doi.org/10.1109/tits.2024.3516828">V2PCP: Toward Online Booking Mechanism for Private Charging Piles</a></h3>
+            <p><span>Xinyu Lu</span>, <span>Jiawei Sun</span>, <span><strong>Jiong Lou</strong></span>, <span>Yusheng Ji</span>, <span>Chentao Wu</span>, <span>Wei Zhao</span>, <span>Guangtao Xue</span>, <span>Yuan Luo</span>, <span>Fan Cheng</span>, <span>Jie Li<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE T-ITS 2025</b> &nbsp; 26(2), 2514–2529</div>
+          </li>
+          <li id="p45">
+            <h3><a href="https://doi.org/10.1109/tkde.2024.3510296">Robust and Communication-Efficient Federated Domain Adaptation via Random Features</a></h3>
+            <p><span>Zhanbo Feng<sup>†</sup></span>, <span>Yuanjie Wang<sup>†</sup></span>, <span>Jie Li</span>, <span>Fan Yang</span>, <span><strong>Jiong Lou</strong></span>, <span>Tiebin Mi</span>, <span>Robert Caiming Qiu</span>, <span>Zhenyu Liao<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TKDE 2025</b> &nbsp; 37(3), 1411–1424</div>
+          </li>
+          <li id="p46">
+            <h3><a href="https://doi.org/10.1109/tsc.2024.3504237">Online Layer-Aware Joint Request Scheduling, Container Placement, and Resource Provision in Edge Computing</a></h3>
+            <p><span>Zhenzheng Li</span>, <span><strong>Jiong Lou</strong></span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Jianxiong Guo</span>, <span>Tian Wang</span>, <span>Weijia Jia<sup>*</sup></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE TSC 2025</b> &nbsp; 18(1), 328–341</div>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>2024</summary>
+        <ol class="papers">
+          <li id="p49">
+            <h3><a href="https://doi.org/10.1109/tc.2024.3441836">Online Container Scheduling With Fast Function Startup and Low Memory Cost in Edge Computing</a></h3>
+            <p><span>Zhenzheng Li</span>, <span><strong>Jiong Lou</strong></span>, <span>Jianfei Wu</span>, <span>Jianxiong Guo</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Ping Shen</span>, <span>Weijia Jia</span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE TC 2024</b> &nbsp; 73(12), 2747–2760</div>
+          </li>
+          <li id="p50">
+            <h3><a href="https://doi.org/10.1109/icws62655.2024.00105">VELO: A Vector Database-Assisted Cloud-Edge Collaborative LLM QoS Optimization Framework</a></h3>
+            <p><span>Zhi Yao</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Ping Shen</span>, <span>Weijia Jia</span></p>
+            <div class="meta"><b>IEEE ICWS 2024</b> &nbsp; 865–876</div>
+          </li>
+          <li id="p54">
+            <h3><a href="https://doi.org/10.1109/tc.2024.3404102">BSR-FL: An Efficient Byzantine-Robust Privacy-Preserving Federated Learning Framework</a></h3>
+            <p><span>Honghong Zeng</span>, <span>Jie Li<sup>*</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Shijing Yuan</span>, <span>Chentao Wu</span>, <span>Wei Zhao</span>, <span>Sijin Wu</span>, <span>Zhiwen Wang</span></p>
+            <div class="meta"><b>IEEE TC 2024</b> &nbsp; 73(8), 2096–2110</div>
+          </li>
+          <li id="p55">
+            <h3><a href="https://doi.org/10.1109/tsc.2024.3394689">Latency-Aware Container Scheduling in Edge Cluster Upgrades: A Deep Reinforcement Learning Approach</a></h3>
+            <p><span>Hanshuai Cui</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE TSC 2024</b> &nbsp; 17(5), 2530–2543</div>
+          </li>
+          <li id="p56">
+            <h3><a href="https://doi.org/10.1109/tmc.2024.3386936">Joint Resource Overbooking and Container Scheduling in Edge Computing</a></h3>
+            <p><span>Zhiqing Tang</span>, <span>Fangyi Mou</span>, <span><strong>Jiong Lou</strong></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Yuan Wu<sup>*</sup></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE TMC 2024</b> &nbsp; 23(12), 10903–10917</div>
+          </li>
+          <li id="p53">
+            <h3><a href="https://doi.org/10.1109/icc51166.2024.10622991">Efficient Serverless Function Scheduling in Edge Computing</a></h3>
+            <p><span><strong>Jiong Lou</strong></span>, <span>Zhiqing Tang</span>, <span>Xinyu Lu</span>, <span>Shijing Yuan</span>, <span>Jie Li<sup>*</sup></span>, <span>Weijia Jia</span>, <span>Chentao Wu</span></p>
+            <div class="meta"><b>IEEE ICC 2024</b></div>
+          </li>
+          <li id="p60">
+            <h3><a href="https://doi.org/10.1109/tmc.2023.3238868">Startup-Aware Dependent Task Scheduling With Bandwidth Constraints in Edge Computing</a></h3>
+            <p><span><strong>Jiong Lou</strong></span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Wei Zhao</span>, <span>Jie Li</span></p>
+            <div class="meta"><b>IEEE TMC 2024</b> &nbsp; 23(2), 1586–1600</div>
+          </li>
+          <li id="p58">
+            <h3><a href="https://doi.org/10.1109/tnet.2023.3330255">Multi-User Layer-Aware Online Container Migration in Edge-Assisted Vehicular Networks</a></h3>
+            <p><span>Zhiqing Tang<sup>†</sup></span>, <span>Fangyi Mou<sup>†</sup></span>, <span><strong>Jiong Lou</strong></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Yuan Wu<sup>*</sup></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE/ACM ToN 2024</b> &nbsp; 32(2), 1807–1822</div>
+          </li>
+          <li id="p43">
+            <h3><a href="https://doi.org/10.1109/msn63567.2024.00042">LRScheduler: A Layer-Aware and Resource-Adaptive Container Scheduler in Edge Computing</a></h3>
+            <p><span>Zhiqing Tang</span>, <span>Wentao Peng</span>, <span>Jianxiong Guo</span>, <span><strong>Jiong Lou</strong></span>, <span>Hanshuai Cui</span>, <span>Tian Wang</span>, <span>Yuan Wu<sup>*</sup></span>, <span>Weijia Jia</span></p>
+            <div class="meta"><b>IEEE MSN 2024</b> &nbsp; Best Paper Award</div>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>2023</summary>
+        <ol class="papers">
+          <li id="p62">
+            <h3><a href="https://doi.org/10.1109/tmc.2022.3188770">Cost-Effective Scheduling for Dependent Tasks with Tight Deadline Constraints in Mobile Edge Computing</a></h3>
+            <p><span><strong>Jiong Lou</strong></span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Songli Zhang</span>, <span>Weijia Jia<sup>*</sup></span>, <span>Wei Zhao</span>, <span>Jie Li</span></p>
+            <div class="meta"><b>IEEE TMC 2023</b> &nbsp; 22(10), 5829–5845</div>
+          </li>
+          <li id="p64">
+            <h3><a href="https://doi.org/10.1109/tsc.2022.3159728">Efficient Container Assignment and Layer Sequencing in Edge Computing</a></h3>
+            <p><span><strong>Jiong Lou</strong></span>, <span>Hao Luo</span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>IEEE TSC 2023</b> &nbsp; 16(2), 1118–1132</div>
+          </li>
+          <li id="p61">
+            <h3><a href="https://doi.org/10.1109/tnsm.2022.3210204">Energy-Efficient Joint Task Assignment and Migration in Data Centers: A Deep Reinforcement Learning Approach</a></h3>
+            <p><span><strong>Jiong Lou</strong></span>, <span>Zhiqing Tang<sup>*</sup></span>, <span>Weijia Jia<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TNSM 2023</b> &nbsp; 20(2), 961–973</div>
+          </li>
+          <li id="p65">
+            <h3><a href="https://doi.org/10.1109/tmc.2021.3139995">Layer Dependency-Aware Learning Scheduling Algorithms for Containers in Mobile Edge Computing</a></h3>
+            <p><span>Zhiqing Tang</span>, <span><strong>Jiong Lou</strong></span>, <span>Weijia Jia<sup>*</sup></span></p>
+            <div class="meta"><b>IEEE TMC 2023</b> &nbsp; 22(6), 3444–3459</div>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>2022</summary>
+        <ol class="papers">
+          <li id="p63">
+            <h3><a href="https://doi.org/10.1016/j.comnet.2022.109010">Efficient Instance Reuse Approach for Service Function Chain Placement in Mobile Edge Computing</a></h3>
+            <p><span>Songli Zhang<sup>*</sup></span>, <span>Weijia Jia<sup>*</sup></span>, <span>Zhiqing Tang</span>, <span><strong>Jiong Lou</strong></span>, <span>Wei Zhao</span></p>
+            <div class="meta"><b>Computer Networks 2022</b> &nbsp; 211, 109010</div>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>2020</summary>
+        <ol class="papers">
+          <li id="p66">
+            <h3><a href="https://doi.org/10.1109/icccn49398.2020.9209593">Dependent Task Offloading for Multiple Jobs in Edge Computing</a></h3>
+            <p><span>Zhiqing Tang</span>, <span><strong>Jiong Lou</strong></span>, <span>Fuming Zhang</span>, <span>Weijia Jia<sup>*</sup></span></p>
+            <div class="meta"><b>ICCCN 2020</b></div>
+          </li>
+        </ol>
+      </details>
+    </section>
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <dl>
+        <dt>2026</dt><dd>Blockchain Principles and Technology <span lang="zh-Hans">区块链原理与技术</span> <small>CS9301</small></dd>
+        <dt>2025, 2026</dt><dd>Discrete Mathematics <span lang="zh-Hans">离散数学</span></dd>
+        <dt>2024, 2025</dt><dd>Game Theory and Its Internet Applications <span lang="zh-Hans">博弈论及其互联网应用</span> <small>CS7324</small></dd>
+        <dt>2024</dt><dd>Mathematical Foundations of Computer Science <span lang="zh-Hans">计算机科学中的数学基础</span> <small>CS2304</small></dd>
+        <dt>2024</dt><dd>Computer Fundamentals and Networking <span lang="zh-Hans">计算机基础及网络</span> <small>CS2401E</small></dd>
+        <dt>2023</dt><dd>Computer Organization <span lang="zh-Hans">计算机组成</span></dd>
+        <dt>2017</dt><dd>Computer Networking <small>Teaching assistant</small></dd>
+      </dl>
+    </section>
+    <section id="projects">
+      <h2>Selected research projects</h2>
+      <dl>
+        <dt>2026–2027</dt>
+        <dd>Proactive Security for Open-Source Agent Systems
+          <small>Principal investigator · Shanghai Municipal Major Science and Technology Program</small>
+          <span lang="zh-Hans">开源智能体系统主动安全防护关键技术与工具研究</span></dd>
+        <dt>2025–2027</dt>
+        <dd>Service Deployment and Task Scheduling for Complex Edge Intelligence Scenarios
+          <small>Principal investigator · National Natural Science Foundation of China, Young Scientists Fund</small>
+          <span lang="zh-Hans">面向复杂边缘智能场景的服务部署与任务调度</span></dd>
+        <dt>2024–2026</dt>
+        <dd>Reducing Memory Use in Deep Neural Networks through DAG Scheduling
+          <small>Principal investigator · Shanghai Jiao Tong University, faculty start-up program</small>
+          <span lang="zh-Hans">基于 DAG 调度的深度神经网络内存占用优化研究</span></dd>
+      </dl>
+    </section>
+    <section id="awards">
+      <h2>Awards and service</h2>
+      <dl>
+        <dt>2024</dt><dd>IEEE–CCF Best Student Paper Award in Services Computing
+          <small><a href="https://doi.org/10.1109/tsc.2022.3159728">Efficient Container Assignment and Layer Sequencing in Edge Computing</a></small></dd>
+        <dt>2024</dt><dd>MSN Best Paper Award
+          <small><a href="https://doi.org/10.1109/msn63567.2024.00042">LRScheduler: A Layer-Aware and Resource-Adaptive Container Scheduler in Edge Computing</a></small></dd>
+        <dt>Service</dt><dd>Forum co-chair, CCF ChinaNet 2025 · Technical program committee, IEEE/ACM CCGrid 2024</dd>
+        <dt>Reviewing</dt><dd>NeurIPS, ICML, INFOCOM, ICDCS, IEEE/ACM ToN, IEEE TC, TMC, TPDS, TDSC, TSC, IoT-J, Computer Networks and JPDC</dd>
+      </dl>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p>I joined Shanghai Jiao Tong University as a Research Assistant Professor in 2023. I work with <a href="https://www.cs.sjtu.edu.cn/jiaoshiml/lijie.html">Prof. Jie Li</a> in the <a href="https://ibdsys.sjtu.edu.cn/">iBDS Lab</a>. My broader interests include container scheduling in edge computing and the security of blockchain networks.</p>
+      <p>I earned my bachelor’s degree in 2016 and my Ph.D. in 2023 from the Department of Computer Science and Engineering at Shanghai Jiao Tong University. My doctoral advisors were Prof. Jie Li and <a href="https://scholar.google.com/citations?user=jtvFB20AAAAJ&amp;hl=en">Prof. Weijia Jia</a>. I worked as a research assistant at the University of Macau (2018–2020) and Beijing Normal University (2020–2022).</p>
+    </section>
+  </main>
+  <footer>
+    <span>Jiong Lou · Shanghai, China</span>
+    <a href="https://www.researchgate.net/profile/Jiong-Lou">ResearchGate</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
-
 </html>
